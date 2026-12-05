@@ -1,0 +1,16 @@
+server:
+  port: 8084
+  servlet:
+    context-path: /file
+spring:
+  application:
+    name: post-service
+  data:
+    mongodb:
+      uri: mongodb://root:root@localhost:27017/file-service?authSource=admin
+
+app:
+  file:
+    download:
+      prefix: http://localhost:8084/file/media/download/
+    storage-dir: C:/home/upload
